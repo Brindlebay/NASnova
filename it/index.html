@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NASnova — Assistenza</title>
+<style>
+:root { color-scheme: light dark; --bg: #f5f5f7; --card: #fff; --text: #1d1d1f; --muted: #6e6e73; --accent: #0a84ff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #000; --card: #1c1c1e; --text: #f5f5f7; --muted: #98989d; --accent: #409cff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 32px; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 20px; margin: 28px 0 6px; }
+p { margin: 0 0 12px; }
+.card { background: var(--card); border-radius: 18px; padding: 20px 22px; margin: 20px 0; }
+.muted { color: var(--muted); font-size: 15px; }
+nav { display: flex; gap: 16px; margin-bottom: 24px; font-size: 15px; }
+a { color: var(--accent); }
+</style>
+</head>
+<body><main>
+<nav><a href="privacy.html">Privacy</a><a href="../">Français</a><a href="../en/">English</a><a href="../de/">Deutsch</a><a href="../es/">Español</a><a href="../nl/">Nederlands</a><a href="../pt/">Português</a></nav>
+<h1>NASnova — Assistenza</h1>
+<p class="muted">I film e le serie del tuo NAS, con le loro locandine, su iPhone, iPad e Apple TV.</p>
+<div class="card">
+<h2>Scrivici</h2><p>Una domanda, un problema, un suggerimento: <a href="mailto:brindlebay.support@gmail.com">brindlebay.support@gmail.com</a></p>
+<h2>Configurare il mio NAS</h2><p>Al primo avvio, l&#x27;assistente configurazione trova il tuo NAS sulla rete e ti guida passo dopo passo: protocollo, account, cartelle, locandine e importazione. Si può riavviare da Impostazioni, “Assistente configurazione”. L&#x27;iPhone, l&#x27;iPad o l&#x27;Apple TV devono essere sulla stessa rete del NAS.</p>
+<h2>Quali NAS?</h2><p>Qualsiasi NAS che condivide le sue cartelle in SMB (SMB2 e SMB3, e SMB1 per i modelli datati come il D-Link DNS-320), NFS o WebDAV, per esempio un Synology, un QNAP, un Western Digital o un D-Link, oppure un computer che condivide una cartella. La modalità Player non modifica mai i tuoi file.</p>
+<h2>Modalità File (NASnova Plus)</h2><p>Su iPhone e iPad, il pulsante ⇄ in alto nell&#x27;app passa al file manager dei tuoi NAS SMB: sfogliare le condivisioni, copiare, tagliare, incollare, rinominare, creare una cartella, eliminare (sempre dopo conferma). Su iOS 26 le copie continuano in background. Foto e video si aprono nel visore e nel player di NASnova; la musica parte con un tocco. Per agire sui file di un altro account del NAS (per esempio l&#x27;amministratore), aggiungilo con il menu “Account” della schermata del NAS. La modalità File arriva con NASnova Plus: due settimane di prova gratuita, poi abbonamento annuale, oppure acquisto a vita. Su un nuovo dispositivo si riattiva da sola; altrimenti tocca “Ripristina acquisti” in Impostazioni › NASnova Plus. Per un rimborso, rivolgiti ad Apple: reportaproblem.apple.com.</p>
+<h2>“Il NAS non risponde”</h2><p>Un NAS in standby impiega qualche secondo a svegliarsi: l&#x27;app riprova da sola. Altrimenti verifica che sia acceso e che il dispositivo sia sulla stessa rete (non sulla rete ospiti del router). Con l&#x27;assistente, l&#x27;app spiega anche un rifiuto: password, permessi dell&#x27;account sulla condivisione, protocollo disattivato.</p>
+<h2>Formati e riproduzione</h2><p>HEVC e H.264, in HDR10, HLG e Dolby Vision quando lo schermo lo consente, sono riprodotti dal player nativo dell&#x27;app, con tutte le tracce audio (Dolby Digital, DTS, TrueHD) e i sottotitoli SRT, ASS e PGS. Gli altri formati sono riprodotti da VLC. Un buffer di riproduzione automatico assorbe i rallentamenti della rete. Se esci dall&#x27;app durante un film su iPhone o iPad, l&#x27;audio continua e il film resta nella Dynamic Island; un film in pausa aspetta il tuo ritorno.</p>
+<h2>Locandine e trame</h2><p>TVmaze e Wikipedia funzionano senza configurare nulla. Per le schede migliori, crea una chiave gratuita su themoviedb.org e inseriscila nelle Impostazioni. Una scheda sbagliata si corregge con “Correggi la scheda”; puoi anche importare la tua locandina.</p>
+<h2>Apple TV e iCloud</h2><p>I NAS che aggiungi sull&#x27;iPhone arrivano su Apple TV tramite iCloud. Per la tua sicurezza, le password non vengono mai inviate ad Apple TV: inseriscile una volta su di essa. Su Apple TV, “Aggiorna” in alto in ogni pannello cerca subito i nuovi film.</p>
+<h2>Guardare senza il NAS</h2><p>Su iPhone e iPad, “Scarica” copia un film sul dispositivo per guardarlo offline. Le copie si gestiscono in Impostazioni, “Download”.</p>
+<h2>Provare senza NAS</h2><p>“Prova la demo” (al primo avvio o al passaggio 1 dell&#x27;assistente) aggiunge dieci film liberi in streaming da internet. Si rimuovono in Impostazioni, “I miei NAS”.</p>
+<h2>Lingue</h2><p>NASnova è disponibile in italiano, inglese, francese, tedesco, spagnolo, olandese e portoghese. Segue la lingua del tuo dispositivo; su iPhone e iPad puoi anche sceglierla in Impostazioni › App › NASnova › Lingua.</p>
+<h2>Riconoscimenti</h2><p>Librerie libere con licenza GNU LGPL 2.1: VLCKit / libVLC (VideoLAN), FFmpeg, libsmb2 (Ronnie Sahlberg; anche nel motore della modalità File, come libreria dinamica separata), libdsm (VideoLabs). Film dimostrativi: Sintel, Tears of Steel, Big Buck Bunny (CC BY 3.0), Elephants Dream (CC BY 2.5), Cosmos Laundromat (CC BY-SA 3.0), Spring e Sprite Fright (CC BY 4.0) © Blender Foundation / Blender Studio; Viaggio nella Luna, Nosferatu e Il gabinetto del dottor Caligari, pubblico dominio; copie di Wikimedia Commons.</p>
+</div>
+<div class="card"><h2>Note legali</h2><p><strong>Editore</strong><br>Jean-Marie Fenart EI (Brindlebay)</p><p><strong>Registrazione</strong><br>Impresa individuale (entrepreneur individuel), SIREN 130 675 390, Francia</p><p><strong>Indirizzo</strong><br>1 rue de l&#x27;Aquarelle, 95520 Osny, Francia</p><p><strong>Direttore della pubblicazione</strong><br>Jean-Marie Fenart</p><p><strong>Contatti</strong><br><a href="mailto:brindlebay.support@gmail.com">brindlebay.support@gmail.com</a></p><p><strong>Telefono</strong><br>+33 7 66 69 80 72</p><p><strong>Distribuzione dell'app</strong><br>Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irlanda</p><p><strong>Hosting del sito</strong><br>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Stati Uniti</p></div>
+</main></body>
+</html>
